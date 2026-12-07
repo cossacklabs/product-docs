@@ -1,2 +1,5 @@
 /resources/_gen/
 acra/getting-started/.DS_Store
+.idea/
+/bin/
+.hugo_build.lock
