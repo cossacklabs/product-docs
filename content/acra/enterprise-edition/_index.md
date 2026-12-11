@@ -21,8 +21,6 @@ Acra Enterprise Edition is tailored for enterprise businesses with multiple apps
 
 Acra Enterprise Edition is compatible with Acra Community Edition (you can start with Acra Community Edition and migrate to Acra Enterprise Edition later).
 
-Review comparison of Acra Community Edition and Acra Enterprise Edition features on [Cossack Labs site](https://www.cossacklabs.com/acra).
-
 ### Key management
 
   * Additional key management options - different ways to trigger key rotation / revocation / generation that are more characteristic of large-scale commercial use-cases. 
@@ -59,19 +57,6 @@ See [Security automation guides](/acra/security-controls/security-logging-and-ev
   * Acra Enterprise Edition allows more flexible distribution of key storage / management components.
 
 
-## Licensing and form-factors of Acra Enterprise Edition
-
-Acra Enterprise Edition is licensed with proprietary licenses. Each license includes our engineering assistance: integration, configuration, policies, deployment, support. We provide several support tiers, so you can select what's better for your SLAs.
-
-See a full list of features on [Cossack Labs's site](https://www.cossacklabs.com/acra).
-
-We provide a great flexibility around Acra Enterprise Edition. Select what is best for your product.
-
-* **Acra license & support** – we give you Acra, your team has full control around Acra. We provide support when required.
-* **Acra managed solution** – we give you Acra, and we manage Acra for you in your infrastructure. We act like your Ops team.
-* **Acra custom solution** – we customize Acra for your use case and your infrastructure. Support another database, change tokenization format, produce more logs, build custom modules for your SCADA system – we are in.
-
-Partial licensing is also possible. You can pre-select components that you need and get a license only for them. For example, license AcraTranslator and its required components without AcraServer. Use less, maintain less, pay less.
 
 
 ## How to evaluate and get started
@@ -80,18 +65,8 @@ Partial licensing is also possible. You can pre-select components that you need 
 
 Check [Acra Community Edition](https://github.com/cossacklabs/acra) on GitHub. Play with [Acra engineering examples](https://github.com/cossacklabs/acra-engineering-demo) – a collection of ready-to-try projects with Acra, database, web application and monitoring tools. Learn how easy it is to integrate Acra data protection into existing application.
 
-### 2. Free playgrounds tailored for your use case.
 
-Sign NDA and get access to a free playground that runs Acra Enterprise Edition, a database of your choice and a client application. 
-
-We allocate some engineering time to tailor free playground for your use case: use suitable data model and showcase relevant scenarios (encryption-decryption, searchable encryption, SQL firewall, monitoring, audit logging, and others).
-
-After evaluating the playground, your team knows more about Acra functionality and security benefits it brings into your project.
-
-Interested in free playground? [Write us](mailto:sales@cossacklabs.com) your use case, language and database, and we'll deploy it for you.
-
-
-### 3. Paid pilot / PoC, highly customized for your use case.
+### 2. Paid pilot / PoC, highly customized for your use case.
 
 Sign NDA, Acra Evaluation license and consulting agreement.
 
