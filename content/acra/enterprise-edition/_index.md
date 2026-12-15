@@ -11,7 +11,9 @@ We are merging Acra Community Edition and Acra Enterprise Edition documentation 
 
 [Acra Community Edition](https://github.com/cossacklabs/acra) has been built to satisfy the needs of security community, startups and technology/security enthusiasts. Acra Community Edition exposes source code of all the security controls and cryptosystems for public review, testing and usage. 
 
-However, for an enterprise environment there are various security and operational requirements that Acra Community Edition does not satisfy, but Acra Enterprise Edition satisfies. 
+Enterprise environments often have additional requirements related to security, infrastructure, integration and operations that go beyond the standard capabilities of Acra Community Edition.
+
+Acra Enterprise Edition is a bespoke data security solution built on Acra, tailored to address these requirements through extended functionality, custom integrations and engineering adapted to each organisation’s infrastructure and use cases.
 
 **Would you like to evaluate Acra Enterprise Edition? Drop us a line at [sales@cossacklabs.com](mailto:sales@cossacklabs.com).**
 
