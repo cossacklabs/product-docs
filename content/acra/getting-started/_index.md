@@ -18,12 +18,12 @@ We've made sure that this documentation service covers maximum of Acra's capabil
 
 ## Acra Enterprise Edition
 
-To get to learn more about enterprise version, please refer to the [Acra Enterprise Edition](/acra/enterprise-edition/) page.
+Acra Enterprise Edition is an Acra-based bespoke data security solution, tailored to the security, architectural and operational requirements of enterprise environments. To get to learn more about enterprise version, please refer to the [Acra Enterprise Edition](/acra/enterprise-edition/) page.
 
 Acra Enterprise Edition supports all security features and is tailored for large infrastructures. Acra Enterprise Edition provides key management utils and policies to configure and control Acra automatically. Best for enterprise businesses with multiple apps / databases. You take Enterprise Acra, we assist with configuration, policies, deployment, support.
 
 ### Evaluation playgrounds, PoCs and pilots
 
-For qualified potential customers interested in a commercial version, we offer free playgrounds built around Acra EE and a number of demo applications - deployed in cloud of your choice, all set up for evaluation. Get your hands dirty without getting your hands dirty first!
+For qualified potential customers interested in a commercial version, we offer free playgrounds built around Acra EE and a number of demo applications - deployed in cloud of your choice, all set up for evaluation.
 
-If you're interested in a commercial version, refer to [Acra Enterprise Edition](/acra/enterprise-edition/#how-to-evaluate-and-get-started) to learn more or [drop us a line](mailto:sales@cossacklabs.com) describing you use case.
+If you're interested in a bespoke solution based on Acra, refer to [Acra Enterprise Edition](/acra/enterprise-edition/#how-to-evaluate-and-get-started) to learn more or [drop us a line](mailto:sales@cossacklabs.com) describing you use case.

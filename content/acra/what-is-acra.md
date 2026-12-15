@@ -166,23 +166,11 @@ Open source and free [Acra Community Edition](https://github.com/cossacklabs/acr
 
 Acra Community Edition supports all major security features, but has a limited support for platforms, integrations, databases. Best for prototyping and small-scale projects with Ops team. You take open source Acra, configure and deploy it.
 
-See list of features on [Cossack Labs's site](https://www.cossacklabs.com/acra).
-
-### Acra Community Edition & services
-
-Open source and free [Acra Community Edition](https://github.com/cossacklabs/acra), boosted by Cossack Labs integration services. 
-
-Get our engineering assistance in configuring, optimizing, scaling Acra. Build custom solutions around Acra CE. Train your team in building secure and reliable systems. Best for small-scale projects without Ops team. You take open source Acra, we assist with configuration and deployment.
-
-See list of services on [Cossack Labs's site](https://www.cossacklabs.com/acra).
-
 
 ### Acra Enterprise Edition
 
-[Acra Enterprise Edition](/acra/enterprise-edition/) is licensed with proprietary licenses. It is compatible with Acra CE (you can start from CE and migrate to EE later).
+[Acra Enterprise Edition](/acra/enterprise-edition/) is an Acra-based bespoke data security solution, tailored to the security, architectural and operational requirements of enterprise environments. It is compatible with Acra CE (you can start from CE and migrate to EE later).
 
 Acra Enterprise Edition supports all security features and is tailored for large infrastructures. Acra EE provides key management utils and policies to configure and control Acra automatically. Best for enterprise businesses with multiple apps / databases. You take Enterprise Acra, we assist with configuration, policies, deployment, support.
 
-See list of features on [Cossack Labs's site](https://www.cossacklabs.com/acra).
-
-Refer to [Acra Enterprise Edition](/acra/enterprise-edition/) to learn more or [drop us a line](mailto:sales@cossacklabs.com) describing you use case.
+Refer to [Acra Enterprise Edition](/acra/enterprise-edition/) to learn more about enterprise features or [drop us a line](mailto:sales@cossacklabs.com) describing you use case.
